@@ -15,6 +15,7 @@ nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-w
 .primary,.ghost{font-size:15px;line-height:1.45;padding:12px 17px;display:inline-flex;justify-content:center;align-items:center;gap:7px;font-weight:600}.ghost{background:#fff9ee;color:#865140}.full{width:100%}.actions{margin-top:15px}.actions button{flex:1}.actions .primary{flex:1.4}.mini{padding:6px 12px;font-size:13px}.pill{font-size:12px;padding:4px 10px;background:#ffede0;color:var(--rose);border:none}.pill.green{background:#e8efdd;color:var(--green)}.pill.gray{color:#88725f;background:#f1ede8}.line{padding:13px 0;border-bottom:1px dashed var(--line)}.line:last-child{border-bottom:none}.line b{display:block}.line .art{width:52px;height:52px;object-fit:contain}.line small{display:block;font-size:12px}.pad{margin-top:13px}.space{margin:16px 0}.notice{padding:11px 14px;font-size:13px;background:#fcf1df;color:#855442;border-radius:14px}.blank{padding:30px 12px;text-align:center}.blank img,.avatar{width:105px;display:block;margin:0 auto 14px}.blank p{margin:5px 0 15px}.hero{display:block;margin:0 auto 10px;width:125px;object-fit:contain;max-height:20vh}.ticket{padding:15px 17px;overflow:hidden}.ticket .sep{margin:14px -18px;border-top:1px dashed #e4c9ae;position:relative}.sep:before,.sep:after{content:"";width:18px;height:18px;position:absolute;top:-10px;border:1px solid var(--line);border-radius:50%;background:var(--cream)}.sep:before{left:-9px}.sep:after{right:-9px}.ticket .art{width:64px}.ticket h3{line-height:1.5}.num{font-family:Georgia,serif;letter-spacing:.03em}.lg{font-size:22px;font-weight:bold}.ledgerHead{background:#f8ecd1;border:1px solid #e7d4b4;border-radius:18px;padding:16px}.ledgerHead b{display:block}.ledgerHead div{flex:1}.garden{isolation:isolate;overflow:hidden;border:3px solid white;box-shadow:0 5px 15px #86532a19;position:relative;aspect-ratio:1.47;border-radius:22px;background:linear-gradient(#fff0bd18,#fff0bd10),var(--garden) center/cover}.garden .pooch{width:29%;right:8%;bottom:2%;position:absolute;animation:sway 7s infinite;transform-origin:bottom}.garden .bouquet{position:absolute;left:8%;bottom:10%;font-size:34px}.garden .tag{position:absolute;top:12px;left:12px;color:#6a452f;padding:6px 13px;border-radius:30px;background:#fff9eceb;font-size:14px}.growth{background:#f5e9db;height:8px;overflow:hidden;border-radius:9px;margin:10px 0}.growth b{background:#89a480}.menu button{width:100%;text-align:left}.menu button .ico{color:#ad5c4e}.menu .row{gap:12px}.menu .arrow{margin-left:auto}.menu b{font-weight:550}.detail{margin:10px 0;color:#77594c;font:16px/1.8 var(--serif)}.subtle{background:#fff7e9;border-radius:16px;padding:14px}.tiny{font-size:12px}.nowrap{white-space:nowrap}.stretch{flex:1;min-width:0}.err{font-size:13px;color:#ac2c2a;margin-top:7px;overflow-wrap:anywhere}.err:empty{display:none}
 #curtain{z-index:12;position:fixed;inset:0;display:flex;align-items:flex-end;justify-content:center;background:#45241663;backdrop-filter:blur(4px)}#sheet{max-width:520px;width:100%;max-height:92vh;max-height:92dvh;overflow:auto;overscroll-behavior:contain;position:relative;border-radius:29px 29px 0 0;background:linear-gradient(150deg,#fff5e6,#fffcf5 57%);padding:26px 22px calc(24px + var(--safe));box-shadow:0 -8px 50px #341a1415;animation:rise .3s ease both}#sheet:before{content:"";display:block;height:4px;width:40px;border-radius:3px;background:#ead5c3;margin:-15px auto 18px}.close{position:absolute;right:15px;top:15px;width:34px;height:34px;z-index:2}.pin{letter-spacing:.55em;text-align:center;font-size:21px;padding:9px 4px 9px 14px}.pin::placeholder{letter-spacing:.05em;font-size:15px}#toast{position:fixed;z-index:40;bottom:calc(100px + var(--safe));max-width:90%;width:max-content;left:50%;transform:translateX(-50%);background:#54392fef;color:white;border-radius:30px;padding:10px 20px;box-shadow:0 5px 25px #431f1614;pointer-events:none;transition:opacity .3s;font-size:14px}#toast:empty{opacity:0}#rain{position:fixed;inset:0;overflow:hidden;z-index:18;pointer-events:none}#rain i{display:block;position:absolute;top:-50px;animation:rain 4s ease-in both;transform-origin:70% 30%}#rain i:not(.bloom){border-radius:90% 15% 80% 15%;background:linear-gradient(140deg,#ffdcbc,#f48081);width:13px;height:20px;box-shadow:inset 1px 1px 3px #fff8}.offline{display:block;width:100%;margin:12px 0;background:#fff1d9;padding:12px;border-radius:14px;font-size:14px}.locked{opacity:.68}.tight{line-height:1.4}.badge{font-size:11px;background:#cb4740;color:white;display:inline-block;padding:0 6px;border-radius:12px}
 @keyframes rain{from{transform:translateY(-10vh) rotate(-80deg)}to{transform:translate(13vw,120vh) rotate(490deg)}}@keyframes lift{50%{margin-bottom:4px}}@keyframes sway{50%{transform:rotate(1.8deg) translateY(-2px)}}@keyframes rise{from{transform:translateY(10%);opacity:.2}to{transform:translateY(0);opacity:1}}@media(min-width:550px){#curtain{align-items:center}#sheet{border-radius:30px;max-width:460px}#entry{max-width:min(520px,63vh)}}@media(max-width:358px){#view{padding-left:12px;padding-right:12px}#view:before{width:calc(100% + 24px);margin-left:-12px}.wallet{padding-left:14px;padding-right:14px}.tile b{margin-left:2px;margin-right:2px}.shortcut{gap:6px;padding:8px}.shortcut b{font-size:13px}.shortcut small{font-size:10px}.shortcut .ico{width:22px}.grid{gap:9px}.serial{font-size:10px}h1{font-size:21px}.chips button{padding:7px 11px}.hint{font-size:11px}}@media(max-height:570px){#entry .intro span,.doorNote{display:none}.enterBtn{padding:8px 20px;bottom:5%}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}#rain{display:none}}
+.draw-intro{gap:13px;padding-right:28px}.little-pup{display:block;object-fit:contain;height:71px;width:71px;flex-shrink:0}.draw-result .little-pup{height:76px;width:84px;margin:0 auto 10px}.draw-result .draw-caption{font-size:clamp(14px,4.12vw,18px);line-height:1.7;letter-spacing:0}.draw-result .detail{max-width:25em;margin:10px auto 14px}.draw-result .subtle{padding:10px 6px}.draw-list{background:#fffefa;border:1px solid #efdfcc;border-radius:19px;margin:15px 0 2px;padding:12px 13px;color:var(--ink);text-align:left}.draw-list h3{font:700 16px/1.5 var(--serif)}.draw-list .between{flex-wrap:wrap;gap:1px 6px}.draw-item{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px dashed #efddca}.draw-item:first-of-type{margin-top:5px}.draw-list>div:first-child{padding-bottom:8px}.draw-item b{font-size:14px}.draw-item strong{font-size:12px;font-weight:600;background:#fff0e6;color:#ad413d;border-radius:20px;padding:2px 9px;white-space:nowrap}.draw-item small{display:block;margin-top:3px;font-size:12px;line-height:1.5;color:#805f50}.draw-art{display:grid;place-items:center;width:42px;flex-shrink:0}.draw-art img{height:42px;width:42px;object-fit:contain}.draw-art .flower{font-size:25px}.draw-tip{background:#edf2e5;color:#526548;padding:8px 10px;border-radius:10px;line-height:1.5}@media(max-width:365px){.draw-art,.draw-art img{width:33px}.draw-item{gap:8px}.draw-list{padding:11px 10px}.draw-list .fine{font-size:11px}.draw-item b{font-size:13px}.draw-item strong{padding:2px 6px;font-size:11px}}
 </style></head>
 <body><div id="book"><div id="view"></div><nav id="nav"></nav></div><div id="entry" hidden></div><div id="curtain" hidden><section role="dialog" aria-modal="true" id="sheet"></section></div><aside id="toast" role="status"></aside><div id="rain"></div>
 <noscript>请开启浏览器 JavaScript 后进入花铺。</noscript>
@@ -71,7 +72,7 @@ async function refresh(manual=false){
  let stamp=++reqNo,r=await api('view');
  if(stamp!==reqNo||busy)return;
  if(!manual&&dialog&&state)return;
- if(!manual&&!offline&&!r.error&&state&&state.version===r.data.version&&week===r.week&&Boolean(sid)===r.admin)return;
+ if(!manual&&!offline&&!r.error&&state&&state.lastDraw?.receipt===r.data.lastDraw?.receipt&&state.version===r.data.version&&week===r.week&&Boolean(sid)===r.admin)return;
  if(r.error){issue=r.error;offline=true;loaded=true}else accept(r);
  if(!dialog)render();
  if(manual)flash(r.error?messages[r.error]:'已同步最新存折')
@@ -138,10 +139,38 @@ function offer(id){
 function secret(){
  sheet(`<h2>藏起来的偏爱</h2><p class="detail">有些东西，卡卡永远不需要攒够小红花才能拥有。</p><div class="menu">${cards().filter(x=>x.cat==='藏起来的').map(x=>button('offer:'+x.id,`<b>${esc(x.name)}</b>${price(x.price)}`,'between line')).join('')}</div>`)
 }
-function showDraw(){
- let r=state.lastDraw;sheet(`<div class="centered">${art((state.tickets.find(t=>t.id===r.ticket)?.img||'pup'),'hero')}<p class="kicker">A little surprise</p><h2 class="space">${esc(r.prize)}</h2><p class="detail">${esc(r.word|| (r.ticket?'心愿券已经收进票夹。':'已经替你记进存折啦。'))}</p><p class="fine">下周一再来抽一支花签。</p>${mainBtn(r.ticket?'page:ticket':r.word?'close':'page:book',r.ticket?'去票夹看看':r.word?'悄悄收好':'去存折看看')}</div>`)
+function drawPrizes(){
+ const items=[
+  [flower,'小红花','1～5 朵','随机抽中 1、2、3、4 或 5 朵，自动存入。'],
+  [art('i7'),'电影之夜','电影券 1 张','卡卡选一部电影，陆陆陪你看。'],
+  [art('i4'),'七分钟的温柔','按摩券 1 张','陆陆给你按摩 7 分钟。'],
+  [art('i5'),'预支减免','最多 5 朵','借了几朵就免几朵，最多免 5 朵。没有预支时，改送 5 朵小红花。'],
+  [art('i1'),'陆陆的悄悄话','不加花','一句只说给卡卡听的话。']
+ ];
+ return `<section class="draw-list" aria-label="花签奖品"><div class="between"><h3>可能抽到什么？</h3><span class="fine">每周抽 1 次，得 1 项</span></div>${items.map(([icon,title,qty,note])=>`<div class="draw-item"><span class="draw-art">${icon}</span><div class="stretch"><div class="between"><b>${title}</b><strong>${qty}</strong></div><small>${note}</small></div></div>`).join('')}<div class="fine draw-tip">两种券自动放进票夹，不另加花。每周一零点（北京时间）刷新。</div></section>`
 }
-
+function showDraw(){
+ const r=state.lastDraw;
+ if(!r){flash('请刷新后再看看这周的花签。');return}
+ const ticket=state.tickets.find(t=>t.id===r.ticket);
+ const receipt=state.ledger.find(e=>e.id===r.receipt);
+ const artName=ticket?.img||(r.word?'i1':receipt?'pup':'i5');
+ const receiptTitle=receipt?`<h2 class="draw-caption">${esc(receipt.reason)}</h2>`:'';
+ const title=r.word?'<h2>陆陆的悄悄话</h2>':receipt?receiptTitle:`<h2>${esc(r.prize)}</h2>`;
+ let detail='';
+ if(r.word)detail=`<p class="detail">${esc(r.word)}</p>`;
+ if(receipt){
+  detail+=`${r.word?receiptTitle:''}<div class="center pad">${flower}<strong class="lg red">+${receipt.amount} 朵${r.manual?' · 陆陆单独送的':' · 已自动到账'}</strong></div><div class="subtle pad">本次余额变化　<b>${number(receipt.bal-receipt.amount)} → ${number(receipt.bal)} 朵</b><br><small>${date(receipt.at)} · 回看不会重复领花</small></div>`;
+ }else if(ticket){
+  detail+='<p class="muted pad">心愿券已收进票夹，本次不另加花。</p>';
+ }else if(r.word){
+  detail+='<p class="muted pad">悄悄话不加花，留在这里，想听的时候就来。</p>';
+ }else if(r.before!=null&&r.after!=null){
+  detail+=`<p class="subtle pad">已抵预支　<b>${number(r.before)} → ${number(r.after)} 朵</b></p>`;
+ }
+ const go=ticket?mainBtn('ticket:'+ticket.id,'查看心愿券'):receipt||!r.word?mainBtn('drawBook','去存折看看'):mainBtn('close','悄悄收好');
+ sheet(`<div class="centered draw-result">${art(artName,'little-pup')}${title}${detail}${go}</div>${drawPrizes()}`,'draw')
+}
 
 function ticket(t,admin=false){
  return `<article class="ticket"><div class="between"><span class="num fine">${ticketNo(t)}</span>${pill(statusName[t.status],t.status==='done'?'green':t.status==='cancel'?'gray':'')}</div><div class="row pad">${art(t.img)}<div class="stretch"><h3>${esc(t.name)}</h3><small>${esc(t.sub)}</small></div>${price(t.cost)}</div>${t.note?`<p class="notice pad">${esc(t.note)}</p>`:''}<div class="sep"></div><div class="between"><small>${date(t.at)}</small>${admin?`<span class="muted">${esc(t.week)}</span>`:button('ticket:'+t.id,'查看票根 ›','textbtn')}</div>${admin&&t.status==='wait'?`<div class="actions">${button('confirm:cancel:'+t.id,'取消并退花','ghost mini')}${button('confirm:done:'+t.id,'已经兑现','primary mini')}</div>`:''}</article>`
@@ -245,11 +274,12 @@ function run(action){
  case 'secret':secret();break;
  case 'rules':sheet(`<h2>小狗幸福银行</h2><p class="detail">卡卡偷偷跟未来的自己借了几朵花。最多可以借 100 朵，不算利息，也不用着急还。</p><div class="notice">余额最低 −100 朵。陆陆每周手动记录奖励，收到的花会先抵掉已经预支的部分。退款按兑换时的原价退回。</div><p class="detail">每周一零点，新的花签和私房钱名额一起刷新。余生认领书要攒够 999 朵才可以递交。</p><small>时间按北京时间计算。小红花是两个人的约定，网页只记账。</small>${mainBtn('page:book','看看我的存折')}`);break;
  case 'wish':if(requireData())sheet(`<h2>写给店主陆陆</h2><p class="detail">花架上没找到想要的？写张小纸条塞给我，我来想想办法。</p><textarea id="note" aria-label="心愿" maxlength="120" placeholder="陆陆，我想和你一起…"></textarea>${pinField()}${send('wish','投进信箱 · 不扣花')}`);break;
+ case 'drawBook':bt='全部';nav('book');break;
  case 'pick':
  if(!requireData())break;
  if(state.drawWeek===week){showDraw();break}
  if(!state.draw){flash('本周花签暂时休息。');break}
- sheet(`<h2>本周花签</h2><div class="centered">${art('pup','hero')}</div><p class="detail">小狗衔来一张花签，拆开看看？</p><div class="notice">可能抽到 1 至 5 朵小红花、电影券、按摩券、减免最多 5 朵预支，或是陆陆的悄悄话。每周一次。</div>${pinField()}${send('pick','拆开花签 · 不扣花')}`);break;
+ sheet(`<div class="draw-intro row">${art('pup','little-pup')}<div><h2>本周花签</h2><p class="muted">卡卡，小狗给你衔来一支花签。</p></div></div>${drawPrizes()}${pinField()}${send('pick','拆开花签 · 不扣花')}`,'pick');break;
  case 'edit':if(sid)editProduct(b);break;
  case 'confirm':if(sid)confirmAction(b,c);break;
  case 'adjust':case 'surprise':if(sid)adjust(a==='surprise');break;
