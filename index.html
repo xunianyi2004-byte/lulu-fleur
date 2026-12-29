@@ -16,6 +16,18 @@ nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:100%;max-w
 #curtain{z-index:12;position:fixed;inset:0;display:flex;align-items:flex-end;justify-content:center;background:#45241663;backdrop-filter:blur(4px)}#sheet{max-width:520px;width:100%;max-height:92vh;max-height:92dvh;overflow:auto;overscroll-behavior:contain;position:relative;border-radius:29px 29px 0 0;background:linear-gradient(150deg,#fff5e6,#fffcf5 57%);padding:26px 22px calc(24px + var(--safe));box-shadow:0 -8px 50px #341a1415;animation:rise .3s ease both}#sheet:before{content:"";display:block;height:4px;width:40px;border-radius:3px;background:#ead5c3;margin:-15px auto 18px}.close{position:absolute;right:15px;top:15px;width:34px;height:34px;z-index:2}.pin{letter-spacing:.55em;text-align:center;font-size:21px;padding:9px 4px 9px 14px}.pin::placeholder{letter-spacing:.05em;font-size:15px}#toast{position:fixed;z-index:40;bottom:calc(100px + var(--safe));max-width:90%;width:max-content;left:50%;transform:translateX(-50%);background:#54392fef;color:white;border-radius:30px;padding:10px 20px;box-shadow:0 5px 25px #431f1614;pointer-events:none;transition:opacity .3s;font-size:14px}#toast:empty{opacity:0}#rain{position:fixed;inset:0;overflow:hidden;z-index:18;pointer-events:none}#rain i{display:block;position:absolute;top:-50px;animation:rain 4s ease-in both;transform-origin:70% 30%}#rain i:not(.bloom){border-radius:90% 15% 80% 15%;background:linear-gradient(140deg,#ffdcbc,#f48081);width:13px;height:20px;box-shadow:inset 1px 1px 3px #fff8}.offline{display:block;width:100%;margin:12px 0;background:#fff1d9;padding:12px;border-radius:14px;font-size:14px}.locked{opacity:.68}.tight{line-height:1.4}.badge{font-size:11px;background:#cb4740;color:white;display:inline-block;padding:0 6px;border-radius:12px}
 @keyframes rain{from{transform:translateY(-10vh) rotate(-80deg)}to{transform:translate(13vw,120vh) rotate(490deg)}}@keyframes lift{50%{margin-bottom:4px}}@keyframes sway{50%{transform:rotate(1.8deg) translateY(-2px)}}@keyframes rise{from{transform:translateY(10%);opacity:.2}to{transform:translateY(0);opacity:1}}@media(min-width:550px){#curtain{align-items:center}#sheet{border-radius:30px;max-width:460px}#entry{max-width:min(520px,63vh)}}@media(max-width:358px){#view{padding-left:12px;padding-right:12px}#view:before{width:calc(100% + 24px);margin-left:-12px}.wallet{padding-left:14px;padding-right:14px}.tile b{margin-left:2px;margin-right:2px}.shortcut{gap:6px;padding:8px}.shortcut b{font-size:13px}.shortcut small{font-size:10px}.shortcut .ico{width:22px}.grid{gap:9px}.serial{font-size:10px}h1{font-size:21px}.chips button{padding:7px 11px}.hint{font-size:11px}}@media(max-height:570px){#entry .intro span,.doorNote{display:none}.enterBtn{padding:8px 20px;bottom:5%}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}#rain{display:none}}
 .draw-intro{gap:13px;padding-right:28px}.little-pup{display:block;object-fit:contain;height:71px;width:71px;flex-shrink:0}.draw-result .little-pup{height:76px;width:84px;margin:0 auto 10px}.draw-result .draw-caption{font-size:clamp(14px,4.12vw,18px);line-height:1.7;letter-spacing:0}.draw-result .detail{max-width:25em;margin:10px auto 14px}.draw-result .subtle{padding:10px 6px}.draw-list{background:#fffefa;border:1px solid #efdfcc;border-radius:19px;margin:15px 0 2px;padding:12px 13px;color:var(--ink);text-align:left}.draw-list h3{font:700 16px/1.5 var(--serif)}.draw-list .between{flex-wrap:wrap;gap:1px 6px}.draw-item{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px dashed #efddca}.draw-item:first-of-type{margin-top:5px}.draw-list>div:first-child{padding-bottom:8px}.draw-item b{font-size:14px}.draw-item strong{font-size:12px;font-weight:600;background:#fff0e6;color:#ad413d;border-radius:20px;padding:2px 9px;white-space:nowrap}.draw-item small{display:block;margin-top:3px;font-size:12px;line-height:1.5;color:#805f50}.draw-art{display:grid;place-items:center;width:42px;flex-shrink:0}.draw-art img{height:42px;width:42px;object-fit:contain}.draw-art .flower{font-size:25px}.draw-tip{background:#edf2e5;color:#526548;padding:8px 10px;border-radius:10px;line-height:1.5}@media(max-width:365px){.draw-art,.draw-art img{width:33px}.draw-item{gap:8px}.draw-list{padding:11px 10px}.draw-list .fine{font-size:11px}.draw-item b{font-size:13px}.draw-item strong{padding:2px 6px;font-size:11px}}
+
+
+/* Product covers, private editor and Kaka's preview */
+.customPhoto{border-radius:12px}.pic img.customPhoto,.pic.cropPhoto img{width:100%;height:100%;inset:0;border-radius:0}.pic.cropPhoto img{object-fit:cover}
+.awaitPhoto{color:#9c6948;font-size:12px;background:#f5ecd9}.failedPhoto{color:#a53838}.hero.customPhoto{width:100%;height:auto;max-height:33vh;object-fit:contain;border-radius:14px}.product-copy,.terms-box p{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word}.terms-box{border-radius:16px;padding:13px 15px;background:#eef2e5;color:#4d654a;margin:15px 0}.terms-box h3{font-size:14px}.terms-box p{font-size:14px;line-height:1.7;margin:3px 0 0}.product-details h2{overflow-wrap:anywhere}.menu .secret-pic{width:44px;height:44px;object-fit:contain}.line.secret-option{gap:10px}.line.secret-option .price{flex-shrink:0}
+#editArea h2,#previewArea h2:first-child{padding-right:31px}
+.artboard{margin-top:14px;padding:13px;background:#fffdf8;border:1px solid #eedcc8;border-radius:18px;box-shadow:0 3px 12px #835c4210}.cover-row{gap:14px}.cover{width:42%;max-width:175px;flex-shrink:0}.cover .pic{width:100%;aspect-ratio:1.24;border-radius:13px;overflow:hidden;position:relative;display:grid;place-items:center;background:radial-gradient(#fffdf8,#fff0e6);box-shadow:inset 0 0 0 1px #a77d4012}.cover-row b{font-size:15px}.cover-row .fine{margin-top:2px}.choose-file{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:3px;overflow:hidden;background:#fff1e8;color:var(--rose);border:1px solid #eebcaa;font-size:14px;font-weight:600;border-radius:28px;margin:8px 0 0;min-height:38px;padding:6px 14px;cursor:pointer}.choose-file .ico{width:18px;height:18px}.choose-file input{opacity:0;position:absolute;inset:0;cursor:pointer;width:100%;height:100%;border:0;padding:0}.choose-file:focus-within{outline:2px solid #ba5041;outline-offset:3px}
+.arch-tools{padding:9px 0 8px}#fitChoice{display:inline-flex;padding:3px;background:#f9efdf;border-radius:30px}#fitChoice button{font-size:13px;padding:5px 13px;border-radius:30px;color:#8a6450}#fitChoice .chosen{background:#fffefa;color:#b8433b;font-weight:600;box-shadow:0 1px 4px #905e4035}#artBank{border-top:1px dashed #e9d7be;padding-top:9px}#artBank summary{font-size:13px;cursor:pointer;color:#7f5540;list-style-position:inside}#artBank summary::marker{color:#c65a49}.stamp-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:10px}.stamp{border:1px solid #ede1d0;background:#fffbf4;display:block;aspect-ratio:1;border-radius:12px;padding:4px}.stamp.chosen{border-color:#dd5c51;box-shadow:inset 0 0 0 1px #dd5c51;background:#ffede2}.stamp img{width:100%;height:auto;display:block}.edit-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.edit-two select{background:#fffefa;color:var(--ink);font:inherit;font-size:16px;border-radius:14px;border:1px solid var(--line);padding:10px 9px;width:100%;height:51px}.edit-two input{height:51px}#editArea label:not(.choose-file){font-size:14px;font-weight:600;margin:14px 0 6px}#editArea label span{font-size:12px;color:var(--mute);font-weight:400}#editArea textarea{display:block;line-height:1.66}#editArea input[readonly]{color:var(--mute);background:#f7efe4}
+.editor-foot{position:sticky;bottom:calc(-24px - var(--safe));margin:15px -22px calc(-24px - var(--safe));padding:11px 22px calc(14px + var(--safe));background:#fffaf2f7;border-top:1px solid #efddca;box-shadow:0 -6px 18px #62452608;z-index:1;backdrop-filter:blur(10px)}
+.editor-foot .actions,.editor-foot .pad{margin-top:0}.editor-foot .actions button{white-space:nowrap}.editor-foot .actions button.primary{flex:1.42}.editor-foot [data-act=editBack],#editArea[hidden]~.editor-foot [data-act=previewItem]{display:none}#editArea[hidden]~.editor-foot [data-act=editBack]{display:inline-flex}.editor-foot+#err:not(:empty){position:sticky;bottom:calc(48px + var(--safe));z-index:2;border:1px solid #e9c4b8;background:#fff3eb;border-radius:12px;padding:10px 13px;margin:28px 0 0}.preview-card{display:grid;place-items:center;padding:17px 0}.preview-card .tile{width:min(51%,198px)}.preview-divider{color:#8a6957;font-size:13px;text-align:center;display:flex;align-items:center;gap:11px;margin-bottom:16px}.preview-divider:before,.preview-divider:after{content:'';flex:1;border-top:1px dashed #ddc2a7}
+@media(max-width:360px){.artboard{padding:10px}.cover-row{gap:10px}.cover-row .fine{font-size:11px}.arch-tools #fitChoice button{padding:5px 9px}.choose-file{padding:6px 10px}.editor-foot .actions button{font-size:14px;padding:11px 10px}}
+
 </style></head>
 <body><div id="book"><div id="view"></div><nav id="nav"></nav></div><div id="entry" hidden></div><div id="curtain" hidden><section role="dialog" aria-modal="true" id="sheet"></section></div><aside id="toast" role="status"></aside><div id="rain"></div>
 <noscript>请开启浏览器 JavaScript 后进入花铺。</noscript>
@@ -26,7 +38,76 @@ const assets=({"garden":"data:image/webp;base64,UklGRpS/AABXRUJQVlA4IIi/AACQyAKd
 const $=id=>document.getElementById(id),doc=document.documentElement, key=location.hash.slice(1), hasKey=/^[\w-]{24}$/.test(key),ownerLink=new URLSearchParams(location.search).has('owner');
 for(let [v,k] of [['scene','welcome'],['garden','garden']])doc.style.setProperty('--'+v,'url('+assets[k]+')');
 const esc=x=>String(x??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
-const art=(name,c='art')=>`<img class="${c}" alt="" draggable="false" src="${assets[name]||assets.pup}">`;
+
+const imageCache=new Map(),awaitingPhotos=new Set(),inFlight=new Set(),customImg=k=>/^p_[a-f0-9]{32}$/.test(k);
+let scheduled=false, savingDraft=null;
+function needPhoto(id){
+ if(!customImg(id)||imageCache.has(id)||inFlight.has(id))return;
+ awaitingPhotos.add(id);
+ if(!scheduled){scheduled=true;Promise.resolve().then(deliverPhotos)}
+}
+async function deliverPhotos(){
+ while(awaitingPhotos.size){
+  const ids=Array.from(awaitingPhotos).slice(0,4);
+  ids.forEach(id=>{awaitingPhotos.delete(id);inFlight.add(id)});
+  const res=await api('photos',{ids});
+  for(const id of ids){
+   inFlight.delete(id);
+   if(!state||![...state.catalog,...state.tickets].some(x=>x.img===id))continue;
+   const src=res.photos?.[id],ok=typeof src==='string'&&/^data:image\/jpeg;base64,[a-zA-Z0-9+/]+=*$/.test(src);
+   if(ok)imageCache.set(id,src);
+   document.querySelectorAll('img[data-photo="'+id+'"]').forEach(el=>{
+    if(ok){el.src=src;el.classList.remove('awaitPhoto');el.alt='商品配图'}
+    else {el.alt='图片加载失败';el.classList.add('failedPhoto')}
+   });
+  }
+ }
+ scheduled=false
+}
+function tidyPhotos(){
+ const keep=new Set([...state.catalog,...state.tickets].map(x=>x.img));
+ for(const id of imageCache.keys())if(!keep.has(id))imageCache.delete(id)
+}
+function art(name,c='art'){
+ const custom=customImg(name),draft=name==='local-preview'&&savingDraft?.photo;
+ if(!custom&&!draft)return `<img class="${c}" alt="" draggable="false" src="${assets[name]||assets.pup}">`;
+ const src=draft||imageCache.get(name);
+ if(!src)needPhoto(name);
+ return `<img class="${c} customPhoto${src?'':' awaitPhoto'}" draggable="false" alt="${src?'商品配图':'正在取图'}" ${custom?`data-photo="${name}"`:''} ${src?`src="${src}"`:''}>`
+}
+const nativePictures=[['i0','情侣头像'],['i1','信封'],['i2','爱心券'],['i3','家务'],['i4','按摩'],['i5','存钱罐'],['i6','健身'],['i7','电影'],['i8','戒指'],['pup','小狗']];
+const shelfCats=['心动','宠爱','陪伴','限定','藏起来的'];
+function cardPicture(x){
+ return `<div class="pic ${x.fit==='cover'?'cropPhoto':''}">${art(x.img)}${x.id==='ring'?'<span class="limited">一生一次</span>':x.id==='pocket'?'<span class="limited">每周一次</span>':''}</div>`
+}
+function termsBox(terms){
+ return terms?`<section class="terms-box"><h3>兑换说明</h3><p>${esc(terms)}</p></section>`:''
+}
+function productBody(x){
+ return `<div class="centered product-details">${art(x.img,'hero')}<h2>${esc(x.name)}</h2><p class="muted">${esc(x.sub)}</p><div class="pad">${price(x.price)}</div></div>${x.info?`<p class="detail product-copy">${esc(x.info)}</p>`:''}${termsBox(x.terms)}${x.id==='pocket'?'<p class="fine space">每周一零点重置。凭券找陆陆领取，网页不会发起转账。</p>':x.id==='ring'?'<p class="fine space">只递交一份邀请。领证这件事，等两个人都准备好了再一起去。</p>':''}`
+}
+async function jpegPhoto(file){
+ if(!file||!file.size||file.size>32*1024*1024)throw Error('请选择一张小于 32 MB 的照片。');
+ if(/svg/i.test(file.type)||/\.svgz?$/i.test(file.name))throw Error('请选择照片或 PNG、JPG、WebP 图片。');
+ const url=URL.createObjectURL(file),im=new Image();
+ try{
+  await new Promise((resolve,reject)=>{im.onload=resolve;im.onerror=()=>reject(Error('这张照片没能打开，换成 JPG 或 PNG 试试。'));im.src=url});
+  if(!im.naturalWidth||!im.naturalHeight)throw Error('这张图片无法读取。');
+  const canvas=document.createElement('canvas'),ctx=canvas.getContext('2d');
+  for(const [max,q] of [[1080,.87],[950,.81],[840,.75],[700,.71],[560,.66],[440,.59]]){
+   const k=Math.min(1,max/Math.max(im.naturalWidth,im.naturalHeight));
+   canvas.width=Math.max(1,Math.round(im.naturalWidth*k));canvas.height=Math.max(1,Math.round(im.naturalHeight*k));
+   ctx.fillStyle='#fff9ee';ctx.fillRect(0,0,canvas.width,canvas.height);
+   ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
+   ctx.drawImage(im,0,0,canvas.width,canvas.height);
+   const src=canvas.toDataURL('image/jpeg',q);
+   if(src.startsWith('data:image/jpeg;base64,')&&src.length<269500)return src;
+  }
+  throw Error('图片处理失败，换一张照片试试。')
+ }finally{URL.revokeObjectURL(url)}
+}
+
+
 const flower=`<svg class="flower" viewBox="0 0 52 52" aria-hidden="true">${Array.from({length:6},(_,i)=>`<g transform="rotate(${i*60-11} 26 26)"><path d="M26 28C19 23 11 11 18 5C22 .5 30 .5 34 5C41 12 33 24 26 28Z" fill="${['#fb6256','#ec4746','#ef4941','#df3939','#f64e44','#fe7263'][i]}" stroke="#d43a32" stroke-width=".55"/><path d="M18 12Q17 6 24 5" stroke="#ffb09a" stroke-width="2.4" opacity=".86" fill="none" stroke-linecap="round"/><path d="M26 26L25 13L28 20Z" fill="#c5342d" opacity=".46"/></g>`).join('')}<circle cx="26" cy="26" r="10.4" fill="#cf3c22"/><circle cx="26" cy="25" r="9" fill="#ffbe38"/><circle cx="25" cy="24" r="6.2" fill="#ffda63"/><circle cx="23.2" cy="21.5" r="2.5" fill="#fff4ba"/></svg>`;
 
 
@@ -51,22 +132,22 @@ function rain(n=13){for(let i=0;i<n;i++){let a=document.createElement('i');if(i%
 function bell(){try{let a=new(window.AudioContext||window.webkitAudioContext)();for(let f of [1480,3350,4760]){let z=a.createOscillator(),g=a.createGain();z.type='sine';z.frequency.value=f;g.gain.setValueAtTime(.025,a.currentTime);g.gain.exponentialRampToValueAtTime(.0001,a.currentTime+.85);z.connect(g);g.connect(a.destination);z.start();z.stop(a.currentTime+1)}setTimeout(()=>a.close(),1600)}catch(e){}}
 function intro(){let el=$('entry');el.hidden=false;el.className='';el.innerHTML=art('welcome','shop')+`<div class="intro"><em>For Kaka, with love</em>陆陆的偏爱花铺<span>只接待一位叫卡卡的小朋友</span></div>`+button('enter','推门进店','enterBtn')+'<div class="doorNote">Lulu’s Flower Shop · No. 000001</div>';document.body.style.overflow='hidden';$('book').inert=true}
 function enter(){bell();rain(23);$('entry').className='opening';try{sessionStorage.setItem('inShop','yes')}catch(e){}setTimeout(()=>{$('entry').hidden=true;$('entry').innerHTML='';$('book').inert=false;document.body.style.overflow=''},930)}
-function closeSheet(){if(busy)return;dialog='';$('curtain').hidden=true;$('sheet').innerHTML='';$('book').inert=false;document.body.style.overflow=''}
+function closeSheet(){if(busy)return;savingDraft=null;dialog='';$('curtain').hidden=true;$('sheet').innerHTML='';$('book').inert=false;document.body.style.overflow=''}
 function sheet(content,type='info'){dialog=type;$('sheet').innerHTML=button('close',ic('x'),'round close','关闭')+content+'<div class="err" id="err" role="alert"></div>';$('curtain').hidden=false;$('sheet').scrollTop=0;document.body.style.overflow='hidden';$('book').inert=true}
 const err=m=>{if($('err')){$('err').textContent=m;$('err').scrollIntoView({block:'nearest'})}else flash(m)};
 
 
-const messages={key:'请从陆陆发来的专属二维码或完整链接进店。',pin:'密码不对哦，再试一次吧。',session:'店主登录已过期，请重新输入密码。',wait:'刚刚试了太多次，请两分钟后再试。',stale:'账本刚有更新，请核对后再确认。',off:'这个心愿刚刚下架了。',already:'这张券已经领过啦。',drawn:'这周的花签已经收好啦。',credit:'这次会超过可用花数，先把心愿留着吧。',empty:'还差一点内容，请检查数字和文字。',full:'等陆陆先读完之前的心愿吧。',fixed:'领证邀请固定为 999 朵。',settled:'这件事已经处理过啦。',network:'暂时连不上存折，请检查网络后重试。',invalid:'请核对内容后重试。'};
+const messages={photo:'图片没有保存成功，请重新选一张。',fields:'请核对商品分类和文字长度。',key:'请从陆陆发来的专属二维码或完整链接进店。',pin:'密码不对哦，再试一次吧。',session:'店主登录已过期，请重新输入密码。',wait:'刚刚试了太多次，请两分钟后再试。',stale:'账本刚有更新，请核对后再确认。',off:'这个心愿刚刚下架了。',already:'这张券已经领过啦。',drawn:'这周的花签已经收好啦。',credit:'这次会超过可用花数，先把心愿留着吧。',empty:'还差一点内容，请检查数字和文字。',full:'等陆陆先读完之前的心愿吧。',fixed:'领证邀请固定为 999 朵。',settled:'这件事已经处理过啦。',network:'暂时连不上存折，请检查网络后重试。',invalid:'请核对内容后重试。'};
 async function api(op,data={}){
  if(!hasKey)return {error:'key'};
- let c=new AbortController(),t=setTimeout(()=>c.abort(),13000);
+ let c=new AbortController(),t=setTimeout(()=>c.abort(),data.photo||op==='photos'?32000:13000);
  try{
   const r=await fetch(endpoint.url+'/rest/v1/rpc/lulu_petals',{method:'POST',headers:{'Content-Type':'application/json',apikey:endpoint.key},body:JSON.stringify({q:{key,sid,op,...data}}),signal:c.signal,cache:'no-store',referrerPolicy:'no-referrer'});
-  if(!r.ok)throw Error();let result=await r.json();return result&&typeof result==='object'?result:{error:'network'}
+  if(r.status===413)return {error:'photo'};if(!r.ok)throw Error();let result=await r.json();return result&&typeof result==='object'?result:{error:'network'}
  }catch(e){return {error:'network'}}finally{clearTimeout(t)}
 }
-function signOut(){sid='';panel='日常';clearTimeout(ttl);if(state)state.catalog=state.catalog.filter(x=>x.on)}
-function accept(r){state=r.data;week=r.week;issue='';offline=false;loaded=true;if(sid&&!r.admin)signOut();if(r.sid){sid=r.sid;clearTimeout(ttl);ttl=setTimeout(()=>{signOut();if(stage==='admin'){closeSheet();render();flash(messages.session)}},1799e3)}}
+function signOut(){sid='';imageCache.clear();panel='日常';clearTimeout(ttl);if(state)state.catalog=state.catalog.filter(x=>x.on)}
+function accept(r){state=r.data;tidyPhotos();week=r.week;issue='';offline=false;loaded=true;if(sid&&!r.admin)signOut();if(r.sid){sid=r.sid;clearTimeout(ttl);ttl=setTimeout(()=>{signOut();if(stage==='admin'){closeSheet();render();flash(messages.session)}},1799e3)}}
 async function refresh(manual=false){
  if(busy||dialog&&!manual)return;
  let stamp=++reqNo,r=await api('view');
@@ -85,16 +166,22 @@ async function submit(op,payload={}){
  if(op!=='login'&&op!=='logout'&&!state)return;
  if($('err'))$('err').textContent='';
  const action=document.querySelector('#sheet [data-send], #view [data-send]'),original=action?.innerHTML;
- if(action){action.disabled=true;action.textContent='正在确认…'}
- busy=true;++reqNo;
+ if(action){action.disabled=true;action.textContent=payload.photo?'正在保存图片…':'正在确认…'}
+ busy=true;++reqNo;const editing=op==='save'||op==='list';if(editing)$('editArea').inert=true;
  const r=await api(op,{...payload,v:state?.version});busy=false;
- if(action){action.disabled=false;action.innerHTML=original}
+ if(action){action.disabled=false;action.innerHTML=original}if(editing&&$('editArea'))$('editArea').inert=false;
  if(pin)pin.value='';
  if(op==='logout'){signOut();closeSheet();nav('shop');return}
  if(r.error){
   let m=messages[r.error]||messages.invalid;
+  if(editing&&r.error==='network'){err('还没收到保存回音，编辑内容已保留。请检查网络后重试。');return}
+  if(editing&&r.error==='stale'){busy=true;try{await keepDraft(op,payload)}finally{busy=false}return}
   if(['stale','session','off','settled','drawn','already','network'].includes(r.error)){closeSheet();if(r.error==='session')signOut();if(r.error==='network'){offline=true;issue='network';m='这次没收到回音，请先查看存折和票夹，别重复提交。'}render();flash(m);refresh();return}
   err(m);return
+ }
+ if(editing&&payload.photo){
+  const entry=r.data.catalog.find(x=>x.id===(op==='save'&&payload.id?payload.id:'c'+r.data.version));
+  if(customImg(entry?.img))imageCache.set(entry.img,payload.photo)
  }
  accept(r);closeSheet();render();
  if(op==='login'){flash('店主陆陆，欢迎回来。');return}
@@ -118,7 +205,7 @@ function home(){
  const all=cards().filter(x=>x.cat!=='藏起来的'),cats=['全部','心动','宠爱','陪伴',...(all.some(x=>x.cat==='限定')?['限定']:[])];
  if(!cats.includes(ct))ct='全部';
  const list=all.filter(x=>ct==='全部'||x.cat===ct).sort((a,b)=>(a.id==='ring')-(b.id==='ring'));
- return heading('陆陆的偏爱花铺','Lulu’s little flower shop',round('secret','heart','藏在爱心里的菜单'))+wallet()+`<div class="shortcuts">${button('pick',ic('gift')+'<div><b>本周花签</b><small>'+(state&&!state.draw?'花签暂时休息':state&&state.drawWeek===week?'回看我的花签':'每周一份惊喜')+'</small></div>','row shortcut')}${button('wish',ic('mail')+'<div><b>许个心愿</b><small>写给店主陆陆</small></div>','row shortcut')}</div><div class="between head"><h2>小狗心愿单</h2><span class="fine">小红花价目表</span></div>${tabs('cat',cats,ct)}<div class="grid">${list.map(x=>button('offer:'+x.id,`<div class="pic">${art(x.img)}${x.id==='ring'?'<span class="limited">一生一次</span>':x.id==='pocket'?'<span class="limited">每周一次</span>':''}</div><b>${esc(x.name)}</b><small>${esc(x.sub)}</small><div class="between">${price(x.price)}<span class="add">${ic('plus')}</span></div>`,'tile')).join('')}</div>${list.length?'':blank('这排花架空着呢','去旁边的花架看看吧。')}${button('secret',ic('heart')+' 还有些偏爱，藏在这里','freehint')}<div class="footer">在遇见你的那一年，春天好像格外漫长。<br>— 陆陆</div>`
+ return heading('陆陆的偏爱花铺','Lulu’s little flower shop',round('secret','heart','藏在爱心里的菜单'))+wallet()+`<div class="shortcuts">${button('pick',ic('gift')+'<div><b>本周花签</b><small>'+(state&&!state.draw?'花签暂时休息':state&&state.drawWeek===week?'回看我的花签':'每周一份惊喜')+'</small></div>','row shortcut')}${button('wish',ic('mail')+'<div><b>许个心愿</b><small>写给店主陆陆</small></div>','row shortcut')}</div><div class="between head"><h2>小狗心愿单</h2><span class="fine">小红花价目表</span></div>${tabs('cat',cats,ct)}<div class="grid">${list.map(x=>button('offer:'+x.id,`${cardPicture(x)}<b>${esc(x.name)}</b><small>${esc(x.sub)}</small><div class="between">${price(x.price)}<span class="add">${ic('plus')}</span></div>`,'tile')).join('')}</div>${list.length?'':blank('这排花架空着呢','去旁边的花架看看吧。')}${button('secret',ic('heart')+' 还有些偏爱，藏在这里','freehint')}<div class="footer">在遇见你的那一年，春天好像格外漫长。<br>— 陆陆</div>`
 }
 const pinField=(admin=false)=>`<label for="pin">${admin?'陆陆的店主密码':'卡卡的六位密码'}</label><input class="pin" id="pin" type="password" maxlength="6" inputmode="numeric" autocomplete="new-password" placeholder="请输入六位密码">`;
 const send=(op,title,id='')=>`<button type="button" class="primary full pad" data-act="send:${op}:${id}" data-send>${title}</button>`;
@@ -134,10 +221,10 @@ function offer(id){
  else if(['pocket','ring'].includes(id)&&state.tickets.some(t=>t.item===id&&t.status!=='cancel'&&(isRing||t.week===week)))warning=isRing?'邀请已经递给陆陆了。':'本周已领过，下周一再来吧。';
  else if(isRing&&after<0)warning='这张邀请不预支，还要攒 '+(-after)+' 朵。';
  else if(after< -100)warning='超过预支上限，还差 '+(-after-100)+' 朵。';
- sheet(`<div class="centered">${art(x.img,'hero')}<h2>${esc(x.name)}</h2><p class="muted">${esc(x.sub)}</p><div class="pad">${price(x.price)}</div></div><p class="detail">${esc(x.info)}</p>${id==='pocket'?'<p class="fine space">每周一零点重置。凭券找陆陆领取，网页不会发起转账。</p>':isRing?'<p class="fine space">只递交一份邀请。领证这件事，等两个人都准备好了再一起去。</p>':''}${state?`<div class="subtle between"><span>兑换前 <b>${number(bal)}</b></span><span>兑换后 <b class="red">${number(after)}</b> 朵</span></div>`:''}${warning?`<div class="notice pad">${warning}</div>${mainBtn('close','知道啦')}`:`<label for="note">给陆陆捎句话（选填）</label><input id="note" maxlength="120" placeholder="想约在哪一天呢？">${pinField()}${send('buy',isRing?'向陆陆递交余生申请':x.price?'确认兑换 · '+x.price+' 朵':'把这张免费券放进票夹',id)}`}`,'offer')
+ sheet(`${productBody(x)}${state?`<div class="subtle between"><span>兑换前 <b>${number(bal)}</b></span><span>兑换后 <b class="red">${number(after)}</b> 朵</span></div>`:''}${warning?`<div class="notice pad">${warning}</div>${mainBtn('close','知道啦')}`:`<label for="note">给陆陆捎句话（选填）</label><input id="note" maxlength="120" placeholder="想约在哪一天呢？">${pinField()}${send('buy',isRing?'向陆陆递交余生申请':x.price?'确认兑换 · '+x.price+' 朵':'把这张免费券放进票夹',id)}`}`,'offer')
 }
 function secret(){
- sheet(`<h2>藏起来的偏爱</h2><p class="detail">有些东西，卡卡永远不需要攒够小红花才能拥有。</p><div class="menu">${cards().filter(x=>x.cat==='藏起来的').map(x=>button('offer:'+x.id,`<b>${esc(x.name)}</b>${price(x.price)}`,'between line')).join('')}</div>`)
+ sheet(`<h2>藏起来的偏爱</h2><p class="detail">有些东西，卡卡永远不需要攒够小红花才能拥有。</p><div class="menu">${cards().filter(x=>x.cat==='藏起来的').map(x=>button('offer:'+x.id,`${art(x.img,'secret-pic')}<span class="stretch"><b>${esc(x.name)}</b><small>${esc(x.sub)}</small></span>${price(x.price)}`,'between line secret-option')).join('')}</div>`)
 }
 function drawPrizes(){
  const items=[
@@ -177,7 +264,7 @@ function ticket(t,admin=false){
 }
 function ticketDetail(id,just=false){
  const t=state.tickets.find(a=>a.id===id);if(!t)return;
- sheet(`<div class="centered"><div class="kicker">Lulu & Kaka · ${ticketNo(t)}</div><h2 class="pad">${just?'心愿券收好啦':statusName[t.status]}</h2>${art(t.img,'hero')}<h3>${esc(t.name)}</h3><p class="muted">${esc(t.sub)}</p>${price(t.cost)}</div>${t.note?`<p class="notice pad">${esc(t.note)}</p>`:''}<div class="line between"><span>兑换时间</span><small>${date(t.at)}</small></div>${t.changed?`<div class="line between"><span>${statusName[t.status]}</span><small>${date(t.changed)}</small></div>`:''}<p class="detail centered">${t.status==='wait'?'这张票已经送到陆陆的后台啦。':t.status==='done'?'这一天，留着以后慢慢想。':'这张票取消啦，扣过的花已原数退回。'}</p>${just?`<p class="centered muted">余额 ${number(state.bal)} 朵</p>`:''}${mainBtn(just?'page:ticket':'close',just?'去我的票夹':'收好票根')}`)
+ sheet(`<div class="centered"><div class="kicker">Lulu & Kaka · ${ticketNo(t)}</div><h2 class="pad">${just?'心愿券收好啦':statusName[t.status]}</h2>${art(t.img,'hero')}<h3>${esc(t.name)}</h3><p class="muted">${esc(t.sub)}</p>${price(t.cost)}</div>${termsBox(t.terms)}${t.note?`<p class="notice pad">${esc(t.note)}</p>`:''}<div class="line between"><span>兑换时间</span><small>${date(t.at)}</small></div>${t.changed?`<div class="line between"><span>${statusName[t.status]}</span><small>${date(t.changed)}</small></div>`:''}<p class="detail centered">${t.status==='wait'?'这张票已经送到陆陆的后台啦。':t.status==='done'?'这一天，留着以后慢慢想。':'这张票取消啦，扣过的花已原数退回。'}</p>${just?`<p class="centered muted">余额 ${number(state.bal)} 朵</p>`:''}${mainBtn(just?'page:ticket':'close',just?'去我的票夹':'收好票根')}`)
 }
 function ticketPage(admin=false){
  const labels=['待兑现','已兑现','已取消','全部'],list=state.tickets.filter(t=>tab==='全部'||t.status===['wait','done','cancel'][labels.indexOf(tab)]);
@@ -207,18 +294,126 @@ function owner(){
  if(!sid)return header+`<div class="panel space">${art('i1','hero')}<h2 class="centered">欢迎回来，陆陆</h2><p class="muted centered pad">今天也有想记给卡卡的小事吗？</p>${pinField(true)}${send('login','打开店主后台')}<div class="err" id="err"></div><p class="fine centered pad">本次登录 30 分钟内有效，离开后台自动退出。</p></div>`;
  let html=`<div class="ledgerHead between centered space"><div><small>当前余额</small><b class="num lg red">${number(state.bal)}</b></div><div><small>待兑现</small><b class="num lg">${tasks().length}</b></div><div><small>新心愿</small><b class="num lg">${wishes().length}</b></div></div>${tabs('panel',['日常','订单','心愿','货架','存折'],panel)}`;
  switch(panel){
- case '日常':html+=`<div class="panel"><h3>${flower} 记一笔小红花</h3><p class="fine pad">每周在这里更新奖励。正数送花，负数扣花。</p><label for="amount">花数</label><input id="amount" type="number" step="1" min="-9999" max="9999" placeholder="例如 5 或 -2"><label for="why">写进存折的理由</label><textarea id="why" maxlength="120" placeholder="留一句只有你们懂的话…"></textarea>${mainBtn('adjust','核对这笔记录')}${button('surprise','今日份偏爱 · 送 10 朵','ghost full pad')}</div><div class="panel menu space">${menuRow('panel:订单','ticket','卡卡的订单',tasks().length+' 张待兑现')}${menuRow('panel:心愿','mail','心愿信箱',wishes().length+' 封未处理')}${menuRow('panel:货架','shop','管理心愿单','上新 / 调价')}${menuRow('confirm:toggle','gift','每周花签',state.draw?'已开启':'已暂停')}</div>`;break;
+ case '日常':html+=`<div class="panel"><h3>${flower} 记一笔小红花</h3><p class="fine pad">每周在这里更新奖励。正数送花，负数扣花。</p><label for="amount">花数</label><input id="amount" type="number" step="1" min="-9999" max="9999" placeholder="例如 5 或 -2"><label for="why">写进存折的理由</label><textarea id="why" maxlength="120" placeholder="留一句只有你们懂的话…"></textarea>${mainBtn('adjust','核对这笔记录')}${button('surprise','今日份偏爱 · 送 10 朵','ghost full pad')}</div><div class="panel menu space">${menuRow('panel:订单','ticket','卡卡的订单',tasks().length+' 张待兑现')}${menuRow('panel:心愿','mail','心愿信箱',wishes().length+' 封未处理')}${menuRow('panel:货架','shop','管理心愿单','商品 / 图片 / 详情')}${menuRow('confirm:toggle','gift','每周花签',state.draw?'已开启':'已暂停')}</div>`;break;
  case '订单':html+=ticketPage(true);break;
  case '心愿':html+=wishCards(true);break;
- case '货架':html+=button('edit',ic('plus')+' 添加项目','primary full')+`<div class="panel space">${state.catalog.map(x=>`<div class="line"><div class="row">${art(x.img)}<div class="stretch"><b>${esc(x.name)}</b><small>${esc(x.sub)}</small></div>${price(x.price)}</div><div class="between pad">${pill(x.on?'已上架':'已下架',x.on?'green':'gray')}<div class="row">${button('edit:'+x.id,'编辑','ghost mini')}${button('confirm:shelf:'+x.id,x.on?'下架':'上架','ghost mini')}</div></div></div>`).join('')}</div>`;break;
+ case '货架':html+=button('edit',ic('plus')+' 添加商品','primary full')+`<div class="panel space">${state.catalog.map(x=>`<div class="line"><div class="row">${art(x.img)}<div class="stretch"><b>${esc(x.name)}</b><small>${esc(x.sub)}</small></div>${price(x.price)}</div><div class="between pad">${pill((x.on?'已上架':'已下架')+' · '+esc(x.cat==='藏起来的'?'隐藏菜单':x.cat),x.on?'green':'gray')}<div class="row">${button('edit:'+x.id,'编辑','ghost mini')}${button('confirm:shelf:'+x.id,x.on?'下架':'上架','ghost mini')}</div></div></div>`).join('')}</div>`;break;
  case '存折':html+=ledger(true)
  }
  return header+html+button('leave','退出后台','ghost full pad')
 }
+
 function editProduct(id){
  const w=state.wishes.find(x=>x.id===id),item=state.catalog.find(x=>x.id===id)||{},kind=w?'list':'save';
- sheet(`<h2>${w?'把心愿搬上花架':item.name?'编辑项目':'给卡卡上新'}</h2><label for="title">项目名称</label><input id="title" maxlength="28" value="${esc(item.name||w?.note.slice(0,28))}"><label for="sub">简短说明</label><input id="sub" maxlength="36" value="${esc(item.sub??'卡卡限定')}"><label for="info">给卡卡的话</label><textarea id="info" maxlength="160">${esc(item.info??w?.note)}</textarea><label for="price">价格（0 表示免费）</label><input type="number" inputmode="numeric" min="0" max="9999" id="price" value="${esc(item.price)}" ${id==='ring'?'readonly':''}>${w?'<label for="note">回信（选填）</label><input id="note" maxlength="120">':''}${send(kind,'确认保存',id||'')}`)
+ const original=publicMenu.find(x=>x.id===id)?.img||'pup',img=item.img||original;
+ savingDraft={id:id||'',kind,original,img,fit:item.fit||(customImg(img)?'cover':'contain'),source:item,photo:null,pending:false,initial:state.version};
+ const d=savingDraft;
+ const title=w?'把心愿搬上花架':item.name?'编辑商品':'给卡卡上新';
+ const cover=cardPicture({...item,img,fit:d.fit});
+ const bank=nativePictures.map(([key,label])=>button('artwork:'+key,art(key),'stamp'+(key===img?' chosen':''),'选用'+label+'插画')).join('');
+ const cat=shelfCats.map(c=>`<option value="${c}" ${c===(item.cat||'限定')?'selected':''}>${c==='藏起来的'?'隐藏菜单':c}</option>`).join('');
+ const saveLabel=kind==='list'?'确认上架':item.name?'保存修改':'保存并上架';
+ sheet(`<section id="editArea"><h2>${title}</h2><p class="fine">陆陆的花架 · ${item.name?(item.on?'已上架':'已下架，保存后仍下架'):'保存后卡卡就能看到'}</p>
+ <div class="artboard"><div class="row cover-row"><div id="cover" class="cover">${cover}</div><div class="stretch">
+ <b>商品封面</b><div id="photoInfo" class="fine" role="status">${customImg(img)?'已上传的照片':'从相册选图，或粘贴照片'}</div>
+ <label class="choose-file" for="productPhoto">${ic('plus')}选择图片<input id="productPhoto" type="file" accept="image/*" aria-label="选择商品图片"></label></div></div>
+ <div class="between arch-tools"><div id="fitChoice">${fitChoices(d.fit)}</div>${button('defaultArt','恢复默认图','textbtn')}</div>
+ <details id="artBank"><summary>从花铺的 10 张插画里挑一张</summary><div class="stamp-grid">${bank}</div></details>
+ <p id="photoAlert" class="err" role="alert"></p></div>
+ <label for="title">商品名称</label><input id="title" maxlength="28" placeholder="给这份心愿取个名字" value="${esc(item.name||w?.note.slice(0,28))}">
+ <div class="edit-two"><div><label for="price">花数 · 0 朵为免费</label><input type="number" inputmode="numeric" min="0" max="9999" id="price" value="${esc(item.price)}" placeholder="0～9999" ${id==='ring'?'readonly':''}></div><div><label for="category">商品分类</label><select id="category">${cat}</select></div></div>
+ ${id==='ring'?'<span class="fine">余生认领书固定 999 朵，不能预支。</span>':id==='pocket'?'<span class="fine">这款商品每周限领一次。</span>':''}
+ <label for="sub">卡片短句 <span>显示在名称下方</span></label><input id="sub" maxlength="36" value="${esc(item.sub??'卡卡限定')}" placeholder="例如　一起散步 · 30 分钟">
+ <label class="between" for="info">商品详情 <span id="infoCount">${(item.info??w?.note??'').length} / 1000</span></label>
+ <textarea id="info" rows="5" maxlength="1000" placeholder="告诉卡卡这份礼物有什么特别的，可以分段写。">${esc(item.info??w?.note)}</textarea>
+ <label class="between" for="terms">兑换说明（选填）<span id="termsCount">${(item.terms||'').length} / 300</span></label>
+ <textarea id="terms" rows="3" maxlength="300" placeholder="写下时间、地点或怎么预约。这里只展示文字。">${esc(item.terms)}</textarea>
+ ${w?'<label for="note">给卡卡回信（选填）</label><input id="note" maxlength="120">':''}
+ </section><section id="previewArea" hidden></section>
+ <div class="editor-foot"><div class="actions">${button('previewItem','预览','ghost')}${button('editBack','继续编辑','ghost')}${send(kind,saveLabel,id||'')}</div></div>`,'product')
 }
+function fitChoices(fit){
+ return ['contain','cover'].map((k,i)=>button('photoFit:'+k,i?'铺满':'完整',fit===k?'chosen':'')).join('')
+}
+function renderCover(){
+ const d=savingDraft;if(!d||dialog!=='product')return;
+ $('cover').innerHTML=cardPicture({id:d.id,fit:d.fit,img:d.photo?'local-preview':d.img});
+ $('fitChoice').innerHTML=fitChoices(d.fit);
+ $('artBank').querySelectorAll('button').forEach(b=>b.classList.toggle('chosen',!d.photo&&b.dataset.act==='artwork:'+d.img));
+ $('photoInfo').textContent=d.photo?'新图待保存 · 已压缩':customImg(d.img)?'已上传的照片':'花铺插画';
+ $('photoAlert').textContent=''
+}
+function chooseArt(k){
+ const d=savingDraft;if(!d||d.pending||!nativePictures.some(([id])=>k===id))return;
+ d.photo=null;d.img=k;d.fit='contain';$('productPhoto').value='';renderCover()
+}
+async function selectPicture(file){
+ const d=savingDraft;
+ if(!file||!d||busy||d.pending||dialog!=='product'||!sid||!$('previewArea').hidden)return;
+ d.pending=true;
+ $('photoInfo').textContent='正在处理照片…';$('photoAlert').textContent='';
+ const buttons=$('sheet').querySelectorAll('button:not(.close),input[type=file]');
+ buttons.forEach(x=>x.disabled=true);
+ try{
+  const src=await jpegPhoto(file);
+  if(savingDraft!==d)return;
+  d.photo=src;d.fit='cover';renderCover()
+ }catch(e){
+  if(savingDraft===d){
+   renderCover();$('photoAlert').textContent=e.message||'选图失败，请换张照片试试。'
+  }
+ }finally{
+  d.pending=false;
+  if(savingDraft===d){$('productPhoto').value='';buttons.forEach(x=>x.disabled=false)}
+ }
+}
+document.addEventListener('change',e=>{
+ if(e.target.id==='productPhoto')selectPicture(e.target.files?.[0])
+});
+document.addEventListener('paste',e=>{
+ if(dialog!=='product'||!savingDraft||!$('previewArea').hidden)return;
+ const f=e.clipboardData?.files?.[0];if(f?.type?.startsWith('image/')){e.preventDefault();selectPicture(f)}
+});
+document.addEventListener('input',e=>{
+ const id=e.target.id;if(dialog==='product'&&(id==='info'||id==='terms'))$(id+'Count').textContent=e.target.value.length+' / '+e.target.maxLength
+});
+function collectProduct(){
+ const d=savingDraft;
+ if(!d||d.pending||busy)return;
+ const vals={name:$('title').value.trim(),price:Number($('price').value),sub:$('sub').value.trim(),info:$('info').value.trim(),terms:$('terms').value.trim(),cat:$('category').value,fit:d.fit,img:d.img};
+ if(!$('price').value||!Number.isInteger(vals.price)||vals.price<0||vals.price>9999||!vals.name){
+  err('请写下名称和 0 到 9999 的整数花数。');return
+ }
+ if(d.photo)vals.photo=d.photo;
+ return vals
+}
+function previewItem(back=false){
+ const d=savingDraft;if(!d)return;
+ if(!back){
+  const x=collectProduct();if(!x)return;
+  d.scroll=$('sheet').scrollTop;x.id=d.id;if(d.photo)x.img='local-preview';
+  $('previewArea').innerHTML=`<h2>卡卡看到的样子</h2><p class="muted">预览中，还没有保存。</p><div class="preview-card"><div class="tile">${cardPicture(x)}<b>${esc(x.name)}</b><small>${esc(x.sub)}</small><div class="between">${price(x.price)}<span class="add">${ic('plus')}</span></div></div></div><div class="preview-divider">商品详情</div>${productBody(x)}`
+ }
+ $('err').textContent='';$('editArea').hidden=!back;$('previewArea').hidden=back;
+ $('sheet').scrollTop=back?(d.scroll||0):0
+}
+async function keepDraft(op,payload){
+ const d=savingDraft;if(!d)return;
+ const latest=await api('view');if(ongoing(d)===false)return;
+ if(!latest.data||!latest.admin){err('同步未完成。请检查网络，确认已登录后再保存。');return}
+ const changed=latest.data.catalog.find(a=>a.id===d.id);
+ const created=latest.data.catalog.find(x=>x.id==='c'+(d.initial+1));
+ if(!d.id&&created&&created.name===payload.name&&created.price===payload.price){
+  err('货架已经有同名同价的商品，请关闭后刷新核对，以免重复上架。');return
+ }
+ const unchanged=d.id&&op==='save'?JSON.stringify(changed)===JSON.stringify(d.source):op==='list'?latest.data.wishes.some(w=>w.id===d.id&&w.status==='wait'):true;
+ if(!unchanged){err('这件商品或心愿已经有新变化。请先复制想保留的文字，再关闭并刷新货架核对。');return}
+ accept(latest);render();d.initial=state.version;
+ err('已同步最新的账本，编辑内容还在。请再点一次保存。')
+}
+function ongoing(d){return savingDraft===d&&dialog==='product'&&Boolean(sid)}
+
+
 let adjustment={};
 function adjust(gift){
  let amount=gift?10:Number($('amount').value),note=gift?'今日份偏爱':$('why').value.trim();
@@ -250,8 +445,7 @@ function doSend(op,id){
  if(op==='wish'&&!payload.note){err('把你的心愿写下来吧。');return}
  if(op==='adjust')payload=adjustment;
  if(op==='list'||op==='save'){
-  Object.assign(payload,{name:$('title').value.trim(),sub:$('sub').value.trim(),info:$('info').value.trim(),price:Number($('price').value)});
-  if(!payload.name||!$('price').value||!Number.isInteger(payload.price)||payload.price<0||payload.price>9999){err('请写下名称和 0 到 9999 的整数价格。');return}
+  const product=collectProduct();if(!product)return;Object.assign(payload,product);
  }
  submit(op,payload)
 }
@@ -281,6 +475,11 @@ function run(action){
  if(!state.draw){flash('本周花签暂时休息。');break}
  sheet(`<div class="draw-intro row">${art('pup','little-pup')}<div><h2>本周花签</h2><p class="muted">卡卡，小狗给你衔来一支花签。</p></div></div>${drawPrizes()}${pinField()}${send('pick','拆开花签 · 不扣花')}`,'pick');break;
  case 'edit':if(sid)editProduct(b);break;
+ case 'artwork':if(sid)chooseArt(b);break;
+ case 'defaultArt':if(sid&&savingDraft)chooseArt(savingDraft.original);break;
+ case 'photoFit':if(sid&&savingDraft){savingDraft.fit=b;renderCover()}break;
+ case 'previewItem':if(sid)previewItem();break;
+ case 'editBack':if(sid)previewItem(true);break;
  case 'confirm':if(sid)confirmAction(b,c);break;
  case 'adjust':case 'surprise':if(sid)adjust(a==='surprise');break;
  case 'send':doSend(b,c);break
